@@ -1,0 +1,20 @@
+algo_params:
+  batch_size: 32
+  buffer_size: 100000
+  exploration_final_eps: 0.15
+  exploration_fraction: 0.3
+  exploration_initial_eps: 1.0
+  gamma: 0.95
+  gradient_steps: 1
+  learning_rate: 0.0003
+  learning_starts: 1000
+  max_grad_norm: 0.5
+  target_update_interval: 100
+  tau: 0.005
+  train_freq: 1
+algorithm: dqn
+app: wordle
+n_envs: 1
+persona: survivor
+seed: 42
+total_timesteps: 200000

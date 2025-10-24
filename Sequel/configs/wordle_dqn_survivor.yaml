@@ -1,0 +1,21 @@
+app: wordle
+algorithm: dqn
+persona: survivor
+seed: 42
+total_timesteps: 200000
+n_envs: 1
+
+algo_params:
+  learning_rate: 0.0001  # Conservative learning rate for stability
+  buffer_size: 50000    # Small buffer to prevent memory issues
+  learning_starts: 1000  # Start learning early
+  batch_size: 32        # Good batch size for stability
+  gamma: 0.95          # Focus on immediate rewards
+  target_update_interval: 50  # Very frequent target updates
+  train_freq: 4        # Update every 4 steps (reduces computation)
+  gradient_steps: 1    # One gradient step per update
+  tau: 0.01           # Faster soft updates
+  exploration_fraction: 0.4   # Long exploration phase
+  exploration_initial_eps: 1.0
+  exploration_final_eps: 0.2  # Higher minimum exploration
+  max_grad_norm: 0.5   # Prevent exploding gradients
